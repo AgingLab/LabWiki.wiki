@@ -26,7 +26,7 @@ PELICAN-related wikis:
 
 Diffusion imaging wikis:
 - Overview and theoretical background
-- Preprocessing with Lab Tools
+- [Preprocessing with Lab Tools](https://github.com/AgingLab/LabWiki/wiki/How-to-Run-DWI-Analysis)
 - Outputs:
   - QCing
   - Microstructure, Tractography, and Connectomics
