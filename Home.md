@@ -28,7 +28,7 @@ Diffusion imaging wikis:
 - Overview and theoretical background
 - [Preprocessing with Lab Tools](https://github.com/AgingLab/LabWiki/wiki/How-to-Run-DWI-Analysis)
 - Outputs:
-  - QCing
+  - [QCing](https://github.com/AgingLab/LabWiki/wiki/How-to-Run-DWI-Analysis)
   - Microstructure, Tractography, and Connectomics
 
 ---
